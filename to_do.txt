@@ -1,0 +1,39 @@
+1 -- créer la page pour importer les 2 fichiers 
+fichier 1
+    view 
+        formulaire fichier1
+    fonction
+        import 
+            fichier 1
+                insere_produit(produit)
+                insere_entrepot(entrepont)
+                insere_stock(produit,nb)
+            fichier 2
+                inserer_bom(bom)
+ok
+
+2--créer la page pour créer une ordre de fabrication (brouillon), avec les champs suivants
+    choix BOM
+    quantité à produire
+    view 
+        creer_ordre(choixBom,quantite)
+    fonction
+        getAllBom()
+        inserer_ordre(choixBom,quantite)
+3--créer une page qui va afficher la liste des ordres de fabrication avec une colonne “Etat” 
+    view 
+        liste_ordre --etat--validation--produire
+    fonction
+        getAllOrdre
+        validerOrdre(ordre)
+        produireOrdre(ordre)
+4--créer une page pour afficher les stocks
+    view 
+        liste_produit
+    fonction
+        getAllProduit
+        getStockInitial(produit)
+        getMouvement(produit)
+        getStockFinal(produit)
+
+

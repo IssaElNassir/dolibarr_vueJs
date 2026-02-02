@@ -1,0 +1,5 @@
+lancer le commande dotnet run dans la fichier dotnet
+lancer le commande npm run dev dans la fichier vuejs
+lancer le commande php -S 127.0.0.1:8000 -t public dans la fichier symphonie
+
+Pour lancer le projet taper sur l'url http://localhost:8080
